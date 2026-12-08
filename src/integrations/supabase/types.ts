@@ -26,6 +26,7 @@ export type Database = {
           role: string | null
           source: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -73,6 +74,7 @@ export type Database = {
           type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           category?: string | null
@@ -130,6 +132,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string
@@ -165,12 +168,13 @@ export type Database = {
           image_alt: string | null
           image_url: string | null
           is_published: boolean
-          items: Json
+          items: NonNullable<Json>
           page_slug: string
-          settings: Json
+          settings: NonNullable<Json>
           subheading: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           block_type?: string
           body?: string | null
@@ -183,9 +187,9 @@ export type Database = {
           image_alt?: string | null
           image_url?: string | null
           is_published?: boolean
-          items?: Json
+          items?: NonNullable<Json>
           page_slug: string
-          settings?: Json
+          settings?: NonNullable<Json>
           subheading?: string | null
           updated_at?: string
         }
@@ -201,9 +205,9 @@ export type Database = {
           image_alt?: string | null
           image_url?: string | null
           is_published?: boolean
-          items?: Json
+          items?: NonNullable<Json>
           page_slug?: string
-          settings?: Json
+          settings?: NonNullable<Json>
           subheading?: string | null
           updated_at?: string
         }
@@ -223,6 +227,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_order?: number
@@ -262,6 +267,7 @@ export type Database = {
           updated_at: string | null
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           content_key: string
           content_type?: string | null
@@ -295,6 +301,7 @@ export type Database = {
           updated_at: string | null
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           alt_text?: string | null
           id?: string
@@ -325,6 +332,7 @@ export type Database = {
           updated_by: string | null
           value: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           key: string
@@ -348,6 +356,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
