@@ -35,6 +35,7 @@ const HTML_TO_ROUTE: Record<string, string> = {
   "blog-ai-educators.html": "/blog/future-of-ai-shaped-by-educators",
   "blog-play.html": "/blog/everyone-loves-to-play",
   "blog-rooted.html": "/blog/rooted-in-relationships-and-rigor",
+  "blog-instructional-rounds.html": "/blog/beyond-the-classroom-visit-instructional-rounds",
 };
 
 export function RedesignLayout({ children, pageInit }: Props) {

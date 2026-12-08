@@ -75,6 +75,7 @@ const PAGE_PATHS: Record<string, string> = {
   "wired-wednesdays": "/workshops-events/wired-wednesdays",
   "blog-who-decided-ai": "/blog/who-decided-your-students-would-get-ai",
   "blog-future-ai-educators": "/blog/future-of-ai-shaped-by-educators",
+  "blog-instructional-rounds": "/blog/beyond-the-classroom-visit-instructional-rounds",
   arc: "/arc",
   contact: "/contact",
 };

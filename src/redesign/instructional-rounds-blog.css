@@ -1,0 +1,43 @@
+.student-ai-heading .ir-title { max-width: 1050px; font-size: 44px; }
+.ir-article .body { max-width: 860px; }
+.ir-callout {
+  margin: 34px 0;
+  padding: 26px 28px 26px 62px;
+  position: relative;
+  background: var(--tint);
+  border-left: 4px solid var(--green);
+  border-radius: 0 12px 12px 0;
+}
+.ir-callout::before {
+  content: "\201C";
+  position: absolute;
+  left: 20px;
+  top: 6px;
+  color: var(--green);
+  font-size: 54px;
+  line-height: 1;
+}
+.ir-article .body .ir-callout p {
+  margin: 0;
+  color: var(--navy);
+  font-size: 20px;
+  line-height: 1.6;
+  font-weight: 600;
+}
+.ir-article .body .ir-questions,
+.ir-article .body .ir-dimensions,
+.ir-article .body .ir-partnership { margin: 10px 0 26px; padding-left: 26px; }
+.ir-article .body .ir-questions li,
+.ir-article .body .ir-dimensions li,
+.ir-article .body .ir-partnership li { margin-bottom: 12px; padding-left: 6px; font-size: 17px; line-height: 1.7; }
+.ir-article .body .ir-steps { margin: 10px 0 26px; padding-left: 26px; }
+.ir-article .body .ir-steps li { margin-bottom: 16px; padding-left: 8px; font-size: 17px; line-height: 1.7; }
+.ir-article .body .ir-dimensions li { font-weight: 700; color: var(--navy); }
+.ir-article .body .ir-signoff { margin-top: 34px; color: var(--navy); font-size: 18px; line-height: 1.7; }
+.ir-article .body .ir-refs li { margin-bottom: 14px; font-size: 16px; line-height: 1.65; overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  .student-ai-heading .ir-title { font-size: 32px; }
+  .ir-callout { padding: 20px 18px 20px 46px; }
+  .ir-callout::before { left: 12px; font-size: 42px; }
+  .ir-article .body .ir-callout p { font-size: 18px; }
+}
