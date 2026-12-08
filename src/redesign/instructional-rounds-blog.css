@@ -26,11 +26,11 @@
 }
 .ir-article .body .ir-questions,
 .ir-article .body .ir-dimensions,
-.ir-article .body .ir-partnership { margin: 10px 0 26px; padding-left: 26px; }
+.ir-article .body .ir-partnership { margin: 10px 0 26px; padding-left: 0; gap: 0; }
 .ir-article .body .ir-questions li,
 .ir-article .body .ir-dimensions li,
-.ir-article .body .ir-partnership li { margin-bottom: 12px; padding-left: 6px; font-size: 17px; line-height: 1.7; }
-.ir-article .body .ir-steps { margin: 10px 0 26px; padding-left: 26px; }
+.ir-article .body .ir-partnership li { margin-bottom: 12px; padding-left: 28px; font-size: 17px; line-height: 1.7; }
+.ir-article .body .ir-steps { margin: 10px 0 26px; padding-left: 30px; list-style: decimal; list-style-position: outside; }
 .ir-article .body .ir-steps li { margin-bottom: 16px; padding-left: 8px; font-size: 17px; line-height: 1.7; }
 .ir-article .body .ir-dimensions li { font-weight: 700; color: var(--navy); }
 .ir-article .body .ir-signoff { margin-top: 34px; color: var(--navy); font-size: 18px; line-height: 1.7; }

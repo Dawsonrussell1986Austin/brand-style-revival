@@ -13,3 +13,6 @@
 - [x] Link it from PDSI Perspectives and the Center for AI.
 - [x] Verify the article and navigation in the preview (CDN image checked separately; localhost does not serve the CDN path).
 - [x] Replace the Center page spotlight conference/proposal cards with the Brattle Square Studio on-demand video series card.
+- [x] Fix the Instructional Rounds photo anywhere it fails to appear.
+- [x] Center the Instructional Rounds card initially and add Michelle Gohagon's byline.
+- [x] Correct bullet and numbered-list formatting on the Instructional Rounds article.

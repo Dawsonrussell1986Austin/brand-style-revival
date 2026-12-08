@@ -10,7 +10,7 @@ export function run() {
   var dotsWrap = document.getElementById('cDots');
   if (!cards.length || !prev || !next || !dotsWrap) return;
   dotsWrap.innerHTML = '';
-  var active = Math.min(1, cards.length - 1); // start with a card centered, neighbours on both sides
+  var active = 0; // start with the newest post centered, with older posts beside it
 
   // dots
   cards.forEach(function (_, i) {
