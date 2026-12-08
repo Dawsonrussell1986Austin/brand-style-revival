@@ -262,6 +262,7 @@ export type Database = {
           content_type: string | null
           content_value: string
           id: string
+          is_published: boolean
           page: string
           section: string
           updated_at: string | null
@@ -273,6 +274,7 @@ export type Database = {
           content_type?: string | null
           content_value: string
           id?: string
+          is_published?: boolean
           page: string
           section: string
           updated_at?: string | null
@@ -283,6 +285,7 @@ export type Database = {
           content_type?: string | null
           content_value?: string
           id?: string
+          is_published?: boolean
           page?: string
           section?: string
           updated_at?: string | null
@@ -296,6 +299,7 @@ export type Database = {
           id: string
           image_key: string
           image_url: string
+          is_published: boolean
           page: string
           section: string
           updated_at: string | null
@@ -307,6 +311,7 @@ export type Database = {
           id?: string
           image_key: string
           image_url: string
+          is_published?: boolean
           page: string
           section: string
           updated_at?: string | null
@@ -317,6 +322,7 @@ export type Database = {
           id?: string
           image_key?: string
           image_url?: string
+          is_published?: boolean
           page?: string
           section?: string
           updated_at?: string | null
