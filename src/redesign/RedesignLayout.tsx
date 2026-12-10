@@ -234,6 +234,12 @@ export function RedesignLayout({ children, pageInit }: Props) {
                 <a href="https://www.facebook.com/acespdsi" target="_blank" rel="noopener" aria-label="Facebook">
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0022 12z"/></svg>
                 </a>
+                <a href="https://www.youtube.com/@ACESCenterforAI" target="_blank" rel="noopener" aria-label="ACES Center for AI on YouTube">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.8 2.8 0 00-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 00-2 2A29 29 0 002 12a29 29 0 00.4 4.8 2.8 2.8 0 002 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 002-2A29 29 0 0022 12a29 29 0 00-.4-4.8zM10 15.2V8.8l5.4 3.2-5.4 3.2z"/></svg>
+                </a>
+                <a href="https://podcasts.apple.com/us/podcast/future-proof-education-ai-and-beyond/id1799034057" target="_blank" rel="noopener" aria-label="Future-Proof Education: AI and Beyond podcast on Apple Podcasts">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2.5" width="6" height="11" rx="3" fill="currentColor" stroke="none"/><path d="M5.5 11.5a6.5 6.5 0 0013 0"/><path d="M12 18v3.5"/></svg>
+                </a>
               </div>
             </div>
             <div>
