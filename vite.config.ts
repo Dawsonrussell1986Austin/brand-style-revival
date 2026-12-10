@@ -10,15 +10,7 @@ const SITE_URL = "https://www.acespdsi.org";
  * Routes that need real (crawler-visible) meta tags in the static HTML,
  * since link scrapers (LinkedIn, Facebook, Slack) don't run JS.
  */
-const PRERENDER_ROUTES = [
-  {
-    path: "ai-conference-2026",
-    title: "ACES AI Conference 2026 | Register Today",
-    description:
-      "Join CT educators and leaders Sept 25, 2026 in Bristol, CT for the ACES AI Conference: keynotes, breakouts, and an Innovation Lab. Register today.",
-    image: `${SITE_URL}/redesign-assets/og-ai-conference.jpg`,
-  },
-];
+const PRERENDER_ROUTES: { path: string; title: string; description: string; image: string }[] = [];
 
 function metaPrerender() {
   return {

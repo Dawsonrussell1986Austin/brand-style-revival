@@ -171,7 +171,6 @@ export function RedesignLayout({ children, pageInit }: Props) {
               </Link>
               <div className="submenu">
                 <Link className="subitem" to="/workshops-events">All Workshops &amp; Events</Link>
-                <Link className="subitem" to="/ai-conference-2026">ACES AI Conference 2026</Link>
                 <Link className="subitem" to="/workshops-events/regulated-classroom">The Regulated Classroom: Train the Trainer</Link>
                 <Link className="subitem" to="/workshops-events/wired-wednesdays">Wired Wednesdays Webinars</Link>
                 <Link className="subitem" to="/digital-tools-webinar">Digital Tools in Action: Free Webinar</Link>
