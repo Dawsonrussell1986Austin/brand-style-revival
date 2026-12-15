@@ -31,6 +31,7 @@ import RAILiteracy from "./redesign/pages-tsx/RAILiteracy";
 import RAIInnovation from "./redesign/pages-tsx/RAIInnovation";
 import RAIResearch from "./redesign/pages-tsx/RAIResearch";
 import RCurriculumCreator from "./redesign/pages-tsx/RCurriculumCreator";
+import RTestPrep from "./redesign/pages-tsx/RTestPrep";
 import RResources from "./redesign/pages-tsx/RResources";
 import RContact from "./redesign/pages-tsx/RContact";
 import RBlogAI from "./redesign/pages-tsx/RBlogAI";
@@ -105,6 +106,7 @@ const App = () => {
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/staff-portal-9472" element={<Admin />} />
             <Route path="/curriculum-creator" element={<RCurriculumCreator />} />
+            <Route path="/test-prep" element={<RTestPrep />} />
             <Route path="/regional-forums" element={<Navigate to="/pdsi-services/regional-forums" replace />} />
             <Route path="/center-for-ai-services" element={<RAICenter />} />
             <Route path="/center-for-ai-services/ai-ready-schools" element={<RAILiteracy />} />

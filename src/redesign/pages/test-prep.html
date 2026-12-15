@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACES Test Prep · ACES Center for Artificial Intelligence</title>
+<meta name="description" content="ACES Test Prep gives current and future educators a short diagnostic, a personal study plan built around their test date, and lessons and practice for Praxis tests and the Connecticut Foundations of Reading test.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/redesign-assets/aces.css">
+<style>
+  .mlist{background:#0A2236;padding:56px 0}
+  .mlist-inner{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .mlist h2{font-size:32px;color:#fff;letter-spacing:-.02em;font-weight:700}
+  .mlist h2 b{color:#5fb7e8}
+  .mlist p{font-size:15.5px;color:#9FB6C8;margin-top:8px;line-height:1.6}
+  .mlist-form{display:flex;gap:12px}
+  .mlist-form input{flex:1;height:52px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);padding:0 18px;font-size:15px;color:#fff;font-family:inherit;outline:none}
+  .mlist-form input::placeholder{color:#7FA8C4}
+  .mlist-form input:focus{border-color:#5fb7e8}
+  .mlist-form{flex-wrap:wrap}
+  .mlist-ok{color:#7fe0b2;font-size:16px;font-weight:700}
+  .mlist-err{width:100%;color:#f0b3a6;font-size:13.5px;font-weight:600}
+  @media(max-width:860px){.mlist-inner{grid-template-columns:1fr}.mlist-form{flex-direction:column}.mlist-form .btn{align-self:flex-start}}
+</style>
+<style>
+  /* ACES Test Prep — page-specific (same rules as the Curriculum Studio page) */
+  .cc-shot{max-width:1080px;margin:0 auto;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 60px 110px -54px rgba(10,34,54,.62)}
+  .cc-shot img{display:block;width:100%;height:auto}
+  .cc-shotcap{text-align:center;font-size:13.5px;color:var(--muted);font-weight:600;margin-top:18px}
+  .fw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .fwcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px 32px;transition:.2s}
+  .fwcard:hover{transform:translateY(-4px);box-shadow:0 28px 52px -34px rgba(10,34,54,.42);border-color:transparent}
+  .fwcard .abbr{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 16px;border-radius:12px;font-size:16px;font-weight:800;letter-spacing:.04em;margin-bottom:20px}
+  .fwcard:nth-child(1) .abbr{background:#E5F0F8;color:var(--blue)}
+  .fwcard:nth-child(2) .abbr{background:#E7F5EE;color:var(--green)}
+  .fwcard:nth-child(3) .abbr{background:#EAF2F8;color:#0c6aa6}
+  .fwcard h3{font-size:21px;font-weight:700;color:var(--ink);letter-spacing:-.02em;margin-bottom:6px}
+  .fwcard .full{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+  .fwcard p{font-size:15px;color:var(--muted);font-weight:400;line-height:1.62}
+  .steps6{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .feat-list{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .tp-note{text-align:center;font-size:13px;color:var(--muted);font-weight:400;margin-top:30px}
+  @media(max-width:980px){
+    .fw-grid,.steps6,.feat-list{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:640px){
+    .fw-grid,.steps6,.feat-list{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="https://aces.org" target="_blank" rel="noopener" aria-label="ACES home — aces.org">
+      <img class="logo" src="/redesign-assets/aces-logo.jpg" alt="ACES — Area Cooperative Educational Services">
+    </a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="events.html">Workshops &amp; Events</a>
+      <a href="regional-forums.html">Regional Forums</a>
+      <div class="hasmenu">
+        <a href="ai-center.html">Center for Artificial Intelligence <svg class="car" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="submenu">
+          <a class="subitem" href="ai-literacy.html">AI Literacy &amp; Learning</a>
+          <a class="subitem" href="ai-innovation.html">Innovation &amp; Design</a>
+          <a class="subitem" href="ai-research.html">Research &amp; Ethical Standards</a>
+          <a class="subitem" href="curriculum-creator.html">Curriculum Studio</a>
+          <a class="subitem" href="test-prep.html">ACES Test Prep</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="pagehero">
+  <div class="crumb"><a href="index.html">Home</a><span class="sep">/</span><a href="ai-center.html">Center for Artificial Intelligence</a><span class="sep">/</span><span>ACES Test Prep</span></div>
+  <div class="inner">
+    <span class="kicker">Featured Initiative · AI Tool</span>
+    <h1>ACES Test <b>Prep.</b></h1>
+    <p>AI-supported preparation for educator certification tests. Each educator gets a short diagnostic, a personal study plan built around their test date, and lessons and practice for the test they are taking.</p>
+  </div>
+</section>
+
+<!-- OVERVIEW + SCREENSHOT -->
+<section class="features" style="padding:84px 0 64px">
+  <div class="wrap">
+    <div class="section-narrow" style="margin-bottom:50px">
+      <span class="kicker">What it is</span>
+      <h2 style="font-size:44px;margin-top:16px">Test prep, <b>planned around you.</b></h2>
+      <p class="lead" style="margin-top:16px">ACES Test Prep helps current and future educators get ready for Praxis tests and the Connecticut Foundations of Reading test. A short diagnostic shows where you are strong and where to focus. From there, the tool builds a week-by-week plan around your test date and the time you have, with lessons, practice questions, and an AI tutor along the way.</p>
+    </div>
+    <div class="cc-shot">
+      <img src="/redesign-assets/test-prep-study-plan.png" width="2160" height="1307" alt="ACES Test Prep: the Study Plan screen showing a six-week plan for the Foundations of Reading test, with this week's lessons and review">
+    </div>
+    <p class="cc-shotcap">The Study Plan screen: each week's lessons and reviews come from your diagnostic results, your test date, and the time you have to study.</p>
+  </div>
+</section>
+
+<!-- TESTS COVERED -->
+<section class="blocks" style="text-align:left">
+  <div class="wrap">
+    <div class="section-narrow" style="margin-bottom:46px">
+      <span class="kicker">Tests covered</span>
+      <h2 style="font-size:46px;margin-top:16px">Prep for the test <b>you're taking.</b></h2>
+      <p class="lead" style="margin-top:18px">Every diagnostic, study plan, and practice test is specific to one test, so your study time goes to the content that test measures.</p>
+    </div>
+    <div class="fw-grid">
+      <div class="fwcard">
+        <span class="abbr">Elementary</span>
+        <div class="full">5 tests</div>
+        <h3>Elementary subtests and reading</h3>
+        <p>Praxis Reading &amp; Language Arts (5002), Mathematics (5003), Social Studies (5004), and Science (5005), plus the Connecticut Foundations of Reading test.</p>
+      </div>
+      <div class="fwcard">
+        <span class="abbr">Specialized</span>
+        <div class="full">3 tests</div>
+        <h3>Specialist tests</h3>
+        <p>Praxis Reading Specialist (5302), Special Education: Foundational Knowledge (5355), and Fundamental Subjects: Content Knowledge (5511).</p>
+      </div>
+      <div class="fwcard">
+        <span class="abbr">Leadership</span>
+        <div class="full">1 test</div>
+        <h3>Superintendent assessment</h3>
+        <p>Praxis School Superintendent Assessment (6991).</p>
+      </div>
+    </div>
+    <p class="tp-note">Praxis is a registered trademark of ETS. ACES Test Prep is not affiliated with or endorsed by ETS.</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="features" style="padding:96px 0">
+  <div class="wrap">
+    <div class="section-narrow" style="margin-bottom:54px">
+      <span class="kicker">How it works</span>
+      <h2 style="font-size:44px;margin-top:16px">From diagnostic to <b>test day.</b></h2>
+      <p class="lead" style="margin-top:16px">A guided path takes you from a first diagnostic to a full-length practice test, with AI support at each step.</p>
+    </div>
+    <div class="steps6">
+      <div class="stepc">
+        <div class="no">1</div>
+        <h4>Choose Your Test</h4>
+        <p>Pick the test you are preparing for. Everything that follows is specific to that test.</p>
+      </div>
+      <div class="stepc">
+        <div class="no">2</div>
+        <h4>Diagnostic</h4>
+        <p>Answer a short set of questions weighted like the real exam to see where you're strong and where to focus.</p>
+      </div>
+      <div class="stepc">
+        <div class="no">3</div>
+        <h4>Study Plan</h4>
+        <p>Get a week-by-week plan built around your test date, your study days, and the time you have.</p>
+      </div>
+      <div class="stepc">
+        <div class="no">4</div>
+        <h4>Learn</h4>
+        <p>Work through lessons organized by your test's content areas, with worked examples that show the thinking step by step.</p>
+      </div>
+      <div class="stepc">
+        <div class="no">5</div>
+        <h4>Practice</h4>
+        <p>Answer exam-style questions, or take a full-length practice test timed like the real one.</p>
+      </div>
+      <div class="stepc">
+        <div class="no">6</div>
+        <h4>Review</h4>
+        <p>See the reason each answer choice is right or wrong, and track your progress as you go.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY EDUCATORS USE IT -->
+<section class="blocks" style="text-align:left">
+  <div class="wrap">
+    <div class="section-narrow" style="margin-bottom:46px">
+      <span class="kicker">Why educators use it</span>
+      <h2 style="font-size:46px;margin-top:16px">Less guessing. <b>More confidence.</b></h2>
+    </div>
+    <div class="feat-list">
+      <div class="vcard">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="M9 15l2 2 4-4"/></svg></div>
+        <h3>A plan that fits your week</h3>
+        <p>Choose your study days and session length. The plan fits the work into the time you have before your test date.</p>
+      </div>
+      <div class="vcard">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15.5a2 2 0 01-2 2H9l-5 4v-15a2 2 0 012-2h12a2 2 0 012 2z"/><path d="M8.5 9.5h7M8.5 13h4.5"/></svg></div>
+        <h3>Help when you're stuck</h3>
+        <p>Ask the AI tutor a question while you study. It can see the page you're on, so its answer fits what you're working on.</p>
+      </div>
+      <div class="vcard">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.5v-2.5a8 8 0 0116 0v2.5"/><rect x="3" y="14" width="4.5" height="6.5" rx="1.8"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.8"/></svg></div>
+        <h3>Listen, or switch to Spanish</h3>
+        <p>Listen to any lesson at your own pace, or switch the lesson to Spanish.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" style="padding-top:88px">
+  <div class="wrap">
+    <div class="cta-inner">
+      <h2>Bring ACES Test Prep to your <b>district.</b></h2>
+      <p>Support paraeducators, teachers on a DSAP, and educators adding a cross-endorsement as they prepare for certification.</p>
+      <div class="cta-cta">
+        <a class="btn btn-white" href="contact.html">Talk With Our Team</a>
+        <a class="btn btn-line" href="https://acesedprep.com" target="_blank" rel="noopener">Visit ACES Test Prep</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAILING LIST -->
+<section class="mlist" data-screen-label="Join our mailing list">
+  <div class="wrap">
+    <div class="mlist-inner">
+      <div>
+        <h2>Join our <b>mailing list.</b></h2>
+        <p>Get upcoming workshops, AI resources, and Center for AI news delivered to your inbox.</p>
+      </div>
+      <form class="mlist-form" name="mailing-list" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="var f=this;fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(function(){f.innerHTML='<p class=\'mlist-ok\'>Thanks — you&#39;re on the list!</p>'}).catch(function(){f.querySelector('.mlist-err').hidden=false});return false">
+        <input type="hidden" name="form-name" value="mailing-list">
+        <p hidden><input name="bot-field"></p>
+        <input type="email" name="email" placeholder="Your email address" required>
+        <button class="btn btn-green" type="submit">Subscribe</button>
+        <p class="mlist-err" hidden>Something went wrong — please try again.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logochip"><img src="/redesign-assets/aces-logo.jpg" alt="ACES — Area Cooperative Educational Services"></div>
+        <h5>PDSI Mission</h5>
+        <p class="desc desc-wide">ACES Professional Development and School Improvement (PDSI) seeks to deliver high-quality, responsive, equity-centered professional learning that empowers educators to innovate and foster the holistic growth of students. Through partnerships with educational leaders and communities, we aim to build joyful, data-informed, forward-thinking environments that ensure equitable outcomes and learning experiences where educators thrive so that their learners can achieve.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/acespdsi" target="_blank" rel="noopener" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0022 12z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Workshops &amp; Events</a></li>
+          <li><a href="ai-center.html">Center for Artificial Intelligence</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact Us</h5>
+        <div class="contact">
+          205 Skiff Street<br>Hamden, CT 06517<br><br>
+          <b>(860) 834-6147</b><br>
+          <a href="mailto:mgohagon@aces.org">mgohagon@aces.org</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 ACES Professional Development &amp; School Improvement. All rights reserved.</span>
+      <span>Area Cooperative Educational Services · Hamden, CT</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/redesign-assets/aces.js"></script>
+</body>
+</html>

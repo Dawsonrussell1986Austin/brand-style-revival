@@ -24,6 +24,7 @@ const HTML_TO_ROUTE: Record<string, string> = {
   "ai-innovation.html": "/center-for-ai-services/innovative-tools",
   "ai-research.html": "/center-for-ai-services/research-ethics",
   "curriculum-creator.html": "/curriculum-creator",
+  "test-prep.html": "/test-prep",
   "wired-wednesdays.html": "/workshops-events/wired-wednesdays",
   "regulated-classroom.html": "/workshops-events/regulated-classroom",
   "resources.html": "/resources",
@@ -196,6 +197,7 @@ export function RedesignLayout({ children, pageInit }: Props) {
                 <Link className="subitem" to="/center-for-ai-services/innovative-tools">Innovation &amp; Design</Link>
                 <Link className="subitem" to="/center-for-ai-services/research-ethics">Research &amp; Ethical Standards</Link>
                 <Link className="subitem" to="/curriculum-creator">Curriculum Studio</Link>
+                <Link className="subitem" to="/test-prep">ACES Test Prep</Link>
               </div>
             </div>
 
