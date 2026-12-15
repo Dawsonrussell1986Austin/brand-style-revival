@@ -1,4 +1,6 @@
 import html from "../pages/ai-innovation.html?raw";
+import { useEffect } from "react";
+import { run as initializeCarousel } from "../scripts/ai-innovation";
 import { RedesignPage } from "../RedesignPage";
 import { useContent } from "@/hooks/useSiteContent";
 
@@ -20,6 +22,7 @@ export default function RAIInnovation() {
     "Request a walkthrough for my school",
   );
   const pageHtml = html.replace("{{WALKTHROUGH_BUTTON_LABEL}}", escapeHtml(walkthroughButtonLabel));
+  useEffect(() => initializeCarousel(), [pageHtml]);
 
   return <RedesignPage html={pageHtml} title={"Innovation & Design"} url={"/center-for-ai-services/innovative-tools"} />;
 }
