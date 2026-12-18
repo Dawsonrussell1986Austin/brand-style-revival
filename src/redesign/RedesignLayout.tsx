@@ -203,10 +203,6 @@ export function RedesignLayout({ children, pageInit }: Props) {
             </div>
 
             <Link to="/contact">Contact</Link>
-            <a className="navsub" href="#subscribe">
-              Newsletter
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg>
-            </a>
           </nav>
         </div>
       </header>
@@ -217,7 +213,7 @@ export function RedesignLayout({ children, pageInit }: Props) {
 
       <footer className="foot">
         {/* Global mailing list (blue band, full width) */}
-        <div className="foot-mlist" id="subscribe">
+        <div className="foot-mlist">
           <div className="wrap foot-mlist-inner">
             <div className="foot-mlist-copy">
               <h3>Join our <b>mailing list.</b></h3>

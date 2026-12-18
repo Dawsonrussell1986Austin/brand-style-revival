@@ -45,8 +45,6 @@
   nav.links a{font-size:14px;font-weight:600;color:var(--ink)}
   nav.links a:hover{color:var(--blue)}
   nav.links a.ai{color:var(--green);display:flex;align-items:center;gap:6px}
-  nav.links a.navsub{display:inline-flex;align-items:center;gap:6px;color:var(--blue)}
-  nav.links a.navsub:hover{color:var(--navy)}
   /* dropdown */
   nav.links .hasmenu{position:relative;display:flex;align-items:center}
   nav.links .hasmenu > a{display:flex;align-items:center;gap:5px}
@@ -712,7 +710,7 @@ body.nav-locked{overflow:hidden}
 }
 
 /* Footer global mailing-list band */
-.foot-mlist{background:#0a2236;border-bottom:1px solid rgba(255,255,255,.06);padding:44px 0;scroll-margin-top:96px}
+.foot-mlist{background:#0a2236;border-bottom:1px solid rgba(255,255,255,.06);padding:44px 0}
 .foot-mlist-inner{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
 .foot-mlist-copy h3{color:#fff;font-size:26px;letter-spacing:-.02em;font-weight:700;line-height:1.2}
 .foot-mlist-copy h3 b{color:#5fb7e8;font-weight:700}
