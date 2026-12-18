@@ -1,6 +1,7 @@
 import html from "../pages/index.html?raw";
 import { run as pageInit } from "../scripts/index";
 import { RedesignPage } from "../RedesignPage";
+import "../research-spotlight.css";
 
 export default function RIndex() {
   return (

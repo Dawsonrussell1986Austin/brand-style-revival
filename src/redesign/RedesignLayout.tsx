@@ -32,6 +32,7 @@ const HTML_TO_ROUTE: Record<string, string> = {
   "pdsi.html": "/pdsi",
   "pdsi-early-childhood.html": "/pdsi/early-childhood",
   "pdsi-k12.html": "/pdsi/k-12-support",
+  "blog-research-spotlight.html": "/blog/teacher-conversations-with-ai",
   "blog-ai.html": "/blog/saving-time-with-ai",
   "blog-ai-educators.html": "/blog/future-of-ai-shaped-by-educators",
   "blog-play.html": "/blog/everyone-loves-to-play",

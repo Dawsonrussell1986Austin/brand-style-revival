@@ -28,6 +28,8 @@ ACES PDSI is a service of Area Cooperative Educational Services (ACES), based in
 
 ## Articles
 
+- [What We Learned From 337,000 Teacher Conversations With AI](https://www.acespdsi.org/blog/teacher-conversations-with-ai): ACES Center for Artificial Intelligence Research Spotlight on teacher AI use, differentiation, professional judgment, and Curriculum Studio. The cited study did not examine Curriculum Studio specifically.
+
 - [Saving Time with AI](https://www.acespdsi.org/blog/saving-time-with-ai)
 - [Everyone Loves to Play](https://www.acespdsi.org/blog/everyone-loves-to-play)
 - [Rooted in Relationships and Rigor](https://www.acespdsi.org/blog/rooted-in-relationships-and-rigor)

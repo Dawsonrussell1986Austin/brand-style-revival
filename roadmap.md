@@ -16,3 +16,6 @@
 - [x] Fix the Instructional Rounds photo anywhere it fails to appear.
 - [x] Center the Instructional Rounds card initially and add Michelle Gohagon's byline.
 - [x] Correct bullet and numbered-list formatting on the Instructional Rounds article.
+- [x] Add the supplied Research Spotlight article with original source links.
+- [x] Feature it in the main and Center for AI blog areas.
+- [x] Verify article navigation and mobile presentation without publishing.

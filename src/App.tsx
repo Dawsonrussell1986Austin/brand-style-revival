@@ -40,6 +40,7 @@ import RBlogAIEducators from "./redesign/pages-tsx/RBlogAIEducators";
 import RBlogPlay from "./redesign/pages-tsx/RBlogPlay";
 import RBlogRooted from "./redesign/pages-tsx/RBlogRooted";
 import RBlogInstructionalRounds from "./redesign/pages-tsx/RBlogInstructionalRounds";
+import RBlogResearchSpotlight from "./redesign/pages-tsx/RBlogResearchSpotlight";
 
 declare global {
   interface Window {
@@ -103,6 +104,7 @@ const App = () => {
             <Route path="/blog/everyone-loves-to-play" element={<RBlogPlay />} />
             <Route path="/blog/rooted-in-relationships-and-rigor" element={<RBlogRooted />} />
             <Route path="/blog/beyond-the-classroom-visit-instructional-rounds" element={<RBlogInstructionalRounds />} />
+            <Route path="/blog/teacher-conversations-with-ai" element={<RBlogResearchSpotlight />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/staff-portal-9472" element={<Admin />} />
             <Route path="/curriculum-creator" element={<RCurriculumCreator />} />
